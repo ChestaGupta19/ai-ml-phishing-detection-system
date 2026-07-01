@@ -1,0 +1,21 @@
+label,text
+phishing,https://secure-login-paypal.verify-account.example/reset
+phishing,http://192.168.1.44/bank/update-password
+phishing,https://bit.ly/free-gift-card-login-now
+phishing,Your mailbox is full verify your account immediately at http://mail-security-check.example.com
+phishing,https://login.microsoftonline.com.security-alert.example/restore
+phishing,Urgent payment failed confirm your card details here
+phishing,https://appleid.apple.com.account-locked.example/verify
+phishing,http://paypal.com.session-verify.example/login
+phishing,https://tinyurl.com/prize-claim-account
+phishing,We detected unusual activity enter your password to avoid suspension
+legitimate,https://www.microsoft.com/en-us/security
+legitimate,https://support.google.com/accounts
+legitimate,https://www.paypal.com/us/security
+legitimate,Your monthly statement is ready in your online banking portal
+legitimate,https://github.com/login
+legitimate,https://www.apple.com/support/apple-id
+legitimate,Team meeting moved to Thursday at 10 AM
+legitimate,Please review the attached project plan before tomorrow
+legitimate,https://www.cloudflare.com/learning/security/
+legitimate,Password reset requested from the official company portal

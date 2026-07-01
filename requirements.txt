@@ -1,0 +1,2 @@
+# This starter version uses only the Python standard library.
+# Keep this file for hosting platforms that expect a Python requirements file.
