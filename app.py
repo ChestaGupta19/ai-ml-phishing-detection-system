@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
@@ -11,8 +12,8 @@ from phishing_detector.model import load_training_csv
 ROOT = Path(__file__).resolve().parent
 MODEL_PATH = ROOT / "models" / "phishing_model.json"
 DATA_PATH = ROOT / "data" / "training_urls.csv"
-HOST = "127.0.0.1"
-PORT = 8080
+HOST = os.environ.get("HOST", "127.0.0.1")
+PORT = int(os.environ.get("PORT", "8080"))
 
 
 def load_or_train_model() -> PhishingModel:
