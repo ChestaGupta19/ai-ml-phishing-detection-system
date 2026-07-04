@@ -1,22 +1,22 @@
-# AI/ML-Based Phishing Detection and Prevention System
+# AI/ML-Based Phishing Detection and Prevention System:
 
 A cybersecurity web application that detects phishing URLs and suspicious messages using a hybrid approach of machine learning and rule-based risk analysis.
 
-## Live Demo
+## Live Demo:
 
 [View Live Project](https://ai-ml-phishing-detection-system.onrender.com)
 
-## Repository
+## Repository:
 
 [View Source Code](https://github.com/ChestaGupta19/ai-ml-phishing-detection-system)
 
-## Overview
+## Overview:
 
 This project is designed to identify phishing attempts by analyzing URLs and message text. It combines a machine learning classifier with explainable rule-based security checks to generate a phishing risk score and a prevention decision.
 
 The system helps users understand whether a URL or message is safe, suspicious, or dangerous. It also explains why the input was flagged, making the result easier to interpret.
 
-## Key Features
+## Key Features:
 
 - Hybrid AI/ML phishing detection using Naive Bayes and rule-based analysis
 - Explainable risk scoring from `0` to `100`
@@ -25,7 +25,7 @@ The system helps users understand whether a URL or message is safe, suspicious, 
 - Simple web interface for analyzing URLs and messages
 - Lightweight Python backend with no heavy external dependencies
 
-## Tech Stack
+## Tech Stack:
 
 | Category | Technologies |
 |---|---|
@@ -36,7 +36,7 @@ The system helps users understand whether a URL or message is safe, suspicious, 
 | Deployment | Render |
 | Version Control | Git, GitHub |
 
-## How It Works
+## How It Works:
 
 1. The user enters a URL or suspicious message.
 2. The system extracts security-related features from the input.
@@ -45,7 +45,7 @@ The system helps users understand whether a URL or message is safe, suspicious, 
 5. The system calculates a risk score.
 6. A prevention decision is generated: `allow`, `review`, `warn`, or `block`.
 
-## Project Structure
+## Project Structure:
 
 ```text
 ai-ml-phishing-detection-system/
@@ -64,7 +64,7 @@ ai-ml-phishing-detection-system/
     `-- prevention.py
 ```
 
-## Installation and Local Setup
+## Installation and Local Setup:
 
 ### 1. Clone the Repository
 
@@ -96,7 +96,7 @@ python app.py
 http://127.0.0.1:8080
 ```
 
-## Example Inputs
+## Example Inputs:
 
 ### Phishing Example
 
@@ -110,7 +110,7 @@ https://secure-login-paypal.verify-account.example/reset
 https://www.microsoft.com/en-us/security
 ```
 
-## Prevention Decisions
+## Prevention Decisions:
 
 | Decision | Meaning |
 |---|---|
@@ -119,7 +119,7 @@ https://www.microsoft.com/en-us/security
 | `warn` | The input is suspicious and should be treated carefully |
 | `block` | Strong phishing indicators were detected |
 
-## Model and Detection Approach
+## Model and Detection Approach:
 
 The project uses a hybrid detection approach:
 
@@ -127,7 +127,7 @@ The project uses a hybrid detection approach:
 - **Rule-Based Layer:** Security rules detect suspicious URL and message patterns.
 - **Prevention Layer:** The final risk score is converted into a practical decision such as `allow`, `review`, `warn`, or `block`.
 
-## Suspicious Signals Detected
+## Suspicious Signals Detected:
 
 The system can identify signals such as:
 
@@ -140,7 +140,7 @@ The system can identify signals such as:
 - Brand impersonation patterns
 - Long or suspicious URLs
 
-## Deployment
+## Deployment:
 
 The project is deployed using Render.
 
@@ -157,7 +157,7 @@ Environment Variable:
 HOST = 0.0.0.0
 ```
 
-## Future Enhancements
+## Future Enhancements:
 
 - Add a larger real-world phishing dataset
 - Improve model accuracy using advanced ML libraries such as scikit-learn
@@ -167,11 +167,11 @@ HOST = 0.0.0.0
 - Add user authentication
 - Add an admin dashboard for threat monitoring
 
-## Author
+## Author:
 
 **Chesta Gupta**
 
-## License
+## License:
 
 This project is for educational and portfolio purposes.
 
